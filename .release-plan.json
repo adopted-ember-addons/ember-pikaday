@@ -2,16 +2,16 @@
   "solution": {
     "ember-pikaday": {
       "impact": "patch",
-      "oldVersion": "5.1.0",
-      "newVersion": "5.1.1",
+      "oldVersion": "5.1.1",
+      "newVersion": "5.1.2",
       "constraints": [
         {
           "impact": "patch",
-          "reason": "Appears in changelog section :bug: Bug Fix"
+          "reason": "Appears in changelog section :house: Internal"
         }
       ],
       "pkgJSONPath": "./package.json"
     }
   },
-  "description": "## Release (2025-02-05)\n\nember-pikaday 5.1.1 (patch)\n\n#### :bug: Bug Fix\n* `ember-pikaday`\n  * [#639](https://github.com/adopted-ember-addons/ember-pikaday/pull/639) Include addon-main.cjs in package.json#files ([@SergeAstapov](https://github.com/SergeAstapov))\n\n#### Committers: 1\n- Sergey Astapov ([@SergeAstapov](https://github.com/SergeAstapov))\n"
+  "description": "## Release (2026-12-11)\n\nember-pikaday 5.1.2 (patch)\n\n#### :house: Internal\n* `ember-pikaday`\n  * [#652](https://github.com/adopted-ember-addons/ember-pikaday/pull/652) ci(publish): publish to npm through OIDC trusted publishing ([@josephdsumner](https://github.com/josephdsumner))\n\n#### Committers: 1\n- Joseph Sumner Temple ([@josephdsumner](https://github.com/josephdsumner))\n"
 }
