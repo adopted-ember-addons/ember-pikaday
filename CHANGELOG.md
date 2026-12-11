@@ -1,5 +1,16 @@
 # Changelog
 
+## Release (2026-12-11)
+
+ember-pikaday 5.1.2 (patch)
+
+#### :house: Internal
+* `ember-pikaday`
+  * [#652](https://github.com/adopted-ember-addons/ember-pikaday/pull/652) ci(publish): publish to npm through OIDC trusted publishing ([@josephdsumner](https://github.com/josephdsumner))
+
+#### Committers: 1
+- Joseph Sumner Temple ([@josephdsumner](https://github.com/josephdsumner))
+
 ## Release (2025-02-05)
 
 ember-pikaday 5.1.1 (patch)
