@@ -1,5 +1,16 @@
 # Changelog
 
+## Release (2026-12-16)
+
+ember-pikaday 5.1.3 (patch)
+
+#### :house: Internal
+* `ember-pikaday`
+  * [#654](https://github.com/adopted-ember-addons/ember-pikaday/pull/654) ci: run CI on Node 22 so the compatibility scenarios install ([@josephdsumner](https://github.com/josephdsumner))
+
+#### Committers: 1
+- Joseph Sumner Temple ([@josephdsumner](https://github.com/josephdsumner))
+
 ## Release (2026-12-11)
 
 ember-pikaday 5.1.2 (patch)
