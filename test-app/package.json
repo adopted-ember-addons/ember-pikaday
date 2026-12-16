@@ -44,7 +44,7 @@
     "webpack": "^5.96.1"
   },
   "engines": {
-    "node": "^20.11.0"
+    "node": ">= 22"
   },
   "volta": {
     "extends": "../package.json"

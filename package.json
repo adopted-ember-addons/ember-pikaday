@@ -117,7 +117,7 @@
   },
   "packageManager": "pnpm@9.14.2",
   "volta": {
-    "node": "20.18.0",
+    "node": "22.24.0",
     "pnpm": "9.14.2"
   },
   "ember-addon": {
