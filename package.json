@@ -7,6 +7,8 @@
     "ember-addon",
     "pikaday"
   ],
+  "homepage": "https://github.com/adopted-ember-addons/ember-pikaday#readme",
+  "bugs": "https://github.com/adopted-ember-addons/ember-pikaday/issues",
   "repository": "https://github.com/adopted-ember-addons/ember-pikaday",
   "license": "MIT",
   "author": "David Strauß",
