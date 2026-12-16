@@ -7,6 +7,20 @@ updates:
       day: thursday
       time: '02:00'
     open-pull-requests-limit: 10
+    labels:
+      - dependencies
+      - internal
     versioning-strategy: increase
+    commit-message:
+      prefix: ''
+  - package-ecosystem: github-actions
+    directory: '/'
+    schedule:
+      interval: weekly
+      day: thursday
+      time: '02:00'
+    labels:
+      - dependencies
+      - internal
     commit-message:
       prefix: ''
