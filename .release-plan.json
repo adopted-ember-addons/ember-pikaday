@@ -2,8 +2,8 @@
   "solution": {
     "ember-pikaday": {
       "impact": "patch",
-      "oldVersion": "5.1.1",
-      "newVersion": "5.1.2",
+      "oldVersion": "5.1.2",
+      "newVersion": "5.1.3",
       "constraints": [
         {
           "impact": "patch",
@@ -13,5 +13,5 @@
       "pkgJSONPath": "./package.json"
     }
   },
-  "description": "## Release (2026-12-11)\n\nember-pikaday 5.1.2 (patch)\n\n#### :house: Internal\n* `ember-pikaday`\n  * [#652](https://github.com/adopted-ember-addons/ember-pikaday/pull/652) ci(publish): publish to npm through OIDC trusted publishing ([@josephdsumner](https://github.com/josephdsumner))\n\n#### Committers: 1\n- Joseph Sumner Temple ([@josephdsumner](https://github.com/josephdsumner))\n"
+  "description": "## Release (2026-12-16)\n\nember-pikaday 5.1.3 (patch)\n\n#### :house: Internal\n* `ember-pikaday`\n  * [#654](https://github.com/adopted-ember-addons/ember-pikaday/pull/654) ci: run CI on Node 22 so the compatibility scenarios install ([@josephdsumner](https://github.com/josephdsumner))\n\n#### Committers: 1\n- Joseph Sumner Temple ([@josephdsumner](https://github.com/josephdsumner))\n"
 }
