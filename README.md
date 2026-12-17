@@ -1,5 +1,6 @@
 # ember-pikaday
 
+[![CI](https://github.com/adopted-ember-addons/ember-pikaday/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/adopted-ember-addons/ember-pikaday/actions/workflows/ci.yml?query=branch%3Amain)
 [![Ember Observer Score](https://emberobserver.com/badges/ember-pikaday.svg)](https://emberobserver.com/addons/ember-pikaday)
 [![NPM](https://badgen.net/npm/v/ember-pikaday)](https://www.npmjs.com/package/ember-pikaday)
 
@@ -22,6 +23,12 @@ Optional prerequisites:
 Anti-prerequisites:
 
 - Remove ember-cli-moment-shim from your app. Earlier versions of this addon required it, but now it will only give you a redundant copy with the one provided by ember-auto-import.
+
+Tested versions:
+
+- Node 22
+- Ember.js 3.28, 4.4, 4.8, 4.12, 5.4, 5.8, 5.12 and 6.0
+- CI also runs the latest Ember.js release, beta and canary, and an Embroider build. These four runs currently fail.
 
 ## Styles
 
